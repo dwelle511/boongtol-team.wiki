@@ -1,5 +1,6 @@
 Welcome to the boongtol-team wiki!
 [(1) 허깅페이스란?](https://wikidocs.net/303462#1)
+
     [(2) 허깅페이스의 주요 라이브러리](https://wikidocs.net/303462#2)
     [(3) Hugging Face Hub 구조](https://wikidocs.net/303462#3-hugging-face-hub)
         [1) Models](https://wikidocs.net/303462#1-models)
